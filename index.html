@@ -7,66 +7,73 @@
     <meta name="theme-color" content="#21102f">
     <title>Rolando Miragaia — Professor e Investigador</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="i18n.js" defer></script>
   </head>
-  <body>
+  <body data-page="home">
     <header class="site-header">
       <a class="site-header__name" href="#inicio">Rolando Miragaia</a>
-      <nav class="site-nav site-nav--desktop" aria-label="Navegação principal">
-        <a href="#sobre">Sobre</a>
-        <a href="#investigacao">Investigação</a>
-        <a href="projetos.html">Projetos</a>
-        <a href="#publicacoes">Publicações</a>
-        <a href="#ligacoes">Ligações</a>
-      </nav>
-      <details class="mobile-menu">
-        <summary aria-label="Menu de navegação">
-          <span class="hamburger" aria-hidden="true">
-            <span></span>
-            <span></span>
-            <span></span>
-          </span>
-        </summary>
-        <nav class="mobile-menu__nav" aria-label="Navegação móvel">
-          <a href="#sobre">Sobre</a>
-          <a href="#investigacao">Investigação</a>
-          <a href="projetos.html">Projetos</a>
-          <a href="#publicacoes">Publicações</a>
-          <a href="#ligacoes">Ligações</a>
+      <div class="site-header__controls">
+        <nav class="site-nav site-nav--desktop" aria-label="Navegação principal" data-i18n-aria-label="nav.main">
+          <a href="#sobre" data-i18n="nav.about">Sobre</a>
+          <a href="#investigacao" data-i18n="nav.research">Investigação</a>
+          <a href="projetos.html" data-i18n="nav.projects">Projetos</a>
+          <a href="#publicacoes" data-i18n="nav.publications">Publicações</a>
+          <a href="#ligacoes" data-i18n="nav.links">Ligações</a>
         </nav>
-      </details>
+        <div class="lang-switch" role="group" aria-label="Selecionar idioma" data-i18n-aria-label="lang.label">
+          <button type="button" class="lang-switch__btn" data-lang-btn="pt" aria-pressed="true">PT</button>
+          <button type="button" class="lang-switch__btn" data-lang-btn="en" aria-pressed="false">EN</button>
+        </div>
+        <details class="mobile-menu">
+          <summary aria-label="Menu de navegação" data-i18n-aria-label="nav.menuButton">
+            <span class="hamburger" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </summary>
+          <nav class="mobile-menu__nav" aria-label="Navegação móvel" data-i18n-aria-label="nav.mobile">
+            <a href="#sobre" data-i18n="nav.about">Sobre</a>
+            <a href="#investigacao" data-i18n="nav.research">Investigação</a>
+            <a href="projetos.html" data-i18n="nav.projects">Projetos</a>
+            <a href="#publicacoes" data-i18n="nav.publications">Publicações</a>
+            <a href="#ligacoes" data-i18n="nav.links">Ligações</a>
+          </nav>
+        </details>
+      </div>
     </header>
 
     <main>
       <section class="hero" id="inicio">
         <div class="hero__content">
-          <p class="eyebrow">Professor Auxiliar · Investigador</p>
+          <p class="eyebrow" data-i18n="hero.eyebrow">Professor Auxiliar · Investigador</p>
           <h1>Rolando Lúcio<br>Germano Miragaia</h1>
-          <p class="hero__summary">
+          <p class="hero__summary" data-i18n="hero.summary">
             Inteligência artificial, aprendizagem automática e computação evolutiva.
           </p>
-          <p class="hero__affiliation">
+          <p class="hero__affiliation" data-i18n-html="hero.affiliation">
             Universidade de Leiria e Oeste <span aria-hidden="true">·</span> Portugal
           </p>
-          <a class="button" href="#sobre">Conheça o meu percurso</a>
+          <a class="button" href="#sobre" data-i18n="hero.cta">Conheça o meu percurso</a>
         </div>
         <figure class="hero__portrait">
-          <img src="assets/rolando-miragaia.png" alt="Fotografia de Rolando Lúcio Germano Miragaia">
+          <img src="assets/rolando-miragaia.png" alt="Fotografia de Rolando Lúcio Germano Miragaia" data-i18n-alt="hero.portraitAlt">
         </figure>
       </section>
 
       <section class="section about" id="sobre">
         <div class="section__heading">
-          <p class="eyebrow">Perfil</p>
-          <h2>Sobre mim</h2>
+          <p class="eyebrow" data-i18n="about.eyebrow">Perfil</p>
+          <h2 data-i18n="about.title">Sobre mim</h2>
         </div>
         <div class="about__content">
-          <p>
+          <p data-i18n="about.p1">
             Sou Professor Auxiliar na Universidade de Leiria e Oeste e investigador
             no Centro de Investigação em Informática e Comunicações (CIIC). A minha
             investigação explora métodos de inteligência artificial aplicados a
             problemas de áreas como música, visão por computador e análise de imagem.
           </p>
-          <p>
+          <p data-i18n-html="about.p2">
             Sou doutorado, <em>cum laude</em>, em Tecnologias Aeroespaciais —
             Informática, numa formação conjunta da Universidade de Vigo e da
             Universidade da Extremadura. A minha tese estudou sistemas
@@ -81,50 +88,50 @@
 
       <section class="section research" id="investigacao">
         <div class="section__heading">
-          <p class="eyebrow">Interesses científicos</p>
-          <h2>Áreas de investigação</h2>
+          <p class="eyebrow" data-i18n="research.eyebrow">Interesses científicos</p>
+          <h2 data-i18n="research.title">Áreas de investigação</h2>
         </div>
         <ul class="topic-list">
-          <li>Inteligência artificial</li>
-          <li>Aprendizagem automática e profunda</li>
-          <li>Computação e algoritmos evolutivos</li>
-          <li>Programação Genética Cartesiana</li>
-          <li>Visão por computador</li>
-          <li>Processamento de sinal</li>
-          <li>Transcrição automática de música</li>
-          <li>Gémeos digitais e análise de imagem com UAV</li>
+          <li data-i18n="research.t1">Inteligência artificial</li>
+          <li data-i18n="research.t2">Aprendizagem automática e profunda</li>
+          <li data-i18n="research.t3">Computação e algoritmos evolutivos</li>
+          <li data-i18n="research.t4">Programação Genética Cartesiana</li>
+          <li data-i18n="research.t5">Visão por computador</li>
+          <li data-i18n="research.t6">Processamento de sinal</li>
+          <li data-i18n="research.t7">Transcrição automática de música</li>
+          <li data-i18n="research.t8">Gémeos digitais e análise de imagem com UAV</li>
         </ul>
-        <a class="publications__more" href="projetos.html">Ver projetos de investigação <span aria-hidden="true">→</span></a>
+        <a class="publications__more" href="projetos.html" data-i18n-html="research.projectsLink">Ver projetos de investigação <span aria-hidden="true">→</span></a>
       </section>
 
       <section class="section affiliations">
         <div class="section__heading">
-          <p class="eyebrow">Atividade</p>
-          <h2>Instituições</h2>
+          <p class="eyebrow" data-i18n="affiliations.eyebrow">Atividade</p>
+          <h2 data-i18n="affiliations.title">Instituições</h2>
         </div>
         <div class="affiliation-list">
           <article class="affiliation">
-            <h3>Universidade de Leiria e Oeste</h3>
-            <p>Professor Auxiliar · Departamento de Engenharia Informática</p>
-            <a href="https://www.ulo.pt/" target="_blank" rel="noreferrer">Visitar a universidade <span aria-hidden="true">↗</span></a>
+            <h3 data-i18n="affiliations.ulo.name">Universidade de Leiria e Oeste</h3>
+            <p data-i18n="affiliations.ulo.role">Professor Auxiliar · Departamento de Engenharia Informática</p>
+            <a href="https://www.ulo.pt/" target="_blank" rel="noreferrer" data-i18n-html="affiliations.ulo.link">Visitar a universidade <span aria-hidden="true">↗</span></a>
           </article>
           <article class="affiliation">
             <h3>CIIC</h3>
-            <p>Centro de Investigação em Informática e Comunicações</p>
-            <a href="https://ciic.ipleiria.pt/" target="_blank" rel="noreferrer">Visitar o centro <span aria-hidden="true">↗</span></a>
+            <p data-i18n="affiliations.ciic.role">Centro de Investigação em Informática e Comunicações</p>
+            <a href="https://ciic.ipleiria.pt/" target="_blank" rel="noreferrer" data-i18n-html="affiliations.ciic.link">Visitar o centro <span aria-hidden="true">↗</span></a>
           </article>
           <article class="affiliation">
-            <h3>GEA · Universidad de Extremadura</h3>
-            <p>Colaboração em investigação em evolução artificial</p>
-            <a href="https://grupogea.unex.es/" target="_blank" rel="noreferrer">Visitar o grupo <span aria-hidden="true">↗</span></a>
+            <h3 data-i18n="affiliations.gea.name">GEA · Universidad de Extremadura</h3>
+            <p data-i18n="affiliations.gea.role">Colaboração em investigação em evolução artificial</p>
+            <a href="https://grupogea.unex.es/" target="_blank" rel="noreferrer" data-i18n-html="affiliations.gea.link">Visitar o grupo <span aria-hidden="true">↗</span></a>
           </article>
         </div>
       </section>
 
       <section class="section publications" id="publicacoes">
         <div class="section__heading">
-          <p class="eyebrow">Produção científica</p>
-          <h2>Publicações</h2>
+          <p class="eyebrow" data-i18n="publications.eyebrow">Produção científica</p>
+          <h2 data-i18n="publications.title">Publicações</h2>
         </div>
         <ol class="publication-list">
           <li>
@@ -209,7 +216,7 @@
           </li>
           <li>
             <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=pt-PT&amp;user=_BrgOuYAAAAJ&amp;citation_for_view=_BrgOuYAAAAJ:zYLM7Y9cAGgC" target="_blank" rel="noreferrer">Evolución de sistema multiclasificador basado en programación genética cartesiana para estimación multitono de audio de piano</a>
-            <p>Tese de doutoramento, Universidad de Extremadura · 2022</p>
+            <p data-i18n="publications.thesis">Tese de doutoramento, Universidad de Extremadura · 2022</p>
           </li>
           <li>
             <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=pt-PT&amp;user=_BrgOuYAAAAJ&amp;citation_for_view=_BrgOuYAAAAJ:IjCSPb-OGe4C" target="_blank" rel="noreferrer">Plum ripeness analysis in real environments using deep learning with convolutional neural networks</a>
@@ -240,26 +247,26 @@
             <p>Proceedings of the Tenth IASTED International Conference on Computer Applications · 2008</p>
           </li>
         </ol>
-        <a class="publications__more" href="https://scholar.google.com/citations?user=_BrgOuYAAAAJ&amp;hl=pt-PT" target="_blank" rel="noreferrer">Ver o perfil completo no Google Scholar <span aria-hidden="true">↗</span></a>
+        <a class="publications__more" href="https://scholar.google.com/citations?user=_BrgOuYAAAAJ&amp;hl=pt-PT" target="_blank" rel="noreferrer" data-scholar-profile data-i18n-html="publications.more">Ver o perfil completo no Google Scholar <span aria-hidden="true">↗</span></a>
       </section>
 
       <section class="section links" id="ligacoes">
         <div class="section__heading">
-          <p class="eyebrow">Mais informação</p>
-          <h2>Ligações</h2>
+          <p class="eyebrow" data-i18n="links.eyebrow">Mais informação</p>
+          <h2 data-i18n="links.title">Ligações</h2>
         </div>
         <div class="link-list">
-          <a href="https://scholar.google.com/citations?user=_BrgOuYAAAAJ&amp;hl=pt-PT" target="_blank" rel="noreferrer">Perfil Google Scholar e publicações <span aria-hidden="true">↗</span></a>
+          <a href="https://scholar.google.com/citations?user=_BrgOuYAAAAJ&amp;hl=pt-PT" target="_blank" rel="noreferrer" data-scholar-profile data-i18n-html="links.scholar">Perfil Google Scholar e publicações <span aria-hidden="true">↗</span></a>
           <a href="https://orcid.org/0000-0003-4213-9302" target="_blank" rel="noreferrer">ORCID <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/in/rolando-miragaia-64ba725b/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-          <a href="mailto:rolando.miragaia@ipleiria.pt">E-mail <span aria-hidden="true">↗</span></a>
+          <a href="mailto:rolando.miragaia@ipleiria.pt" data-i18n-html="links.email">E-mail <span aria-hidden="true">↗</span></a>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <p>Rolando Lúcio Germano Miragaia</p>
-      <a href="#inicio">Voltar ao início ↑</a>
+      <a href="#inicio" data-i18n="footer.top">Voltar ao início ↑</a>
     </footer>
   </body>
 </html>
