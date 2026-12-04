@@ -84,16 +84,14 @@
       "projects.hero.summary":
         "Projetos de investigação científica e desenvolvimento tecnológico em inteligência artificial, aprendizagem automática, computação evolutiva, visão por computador e sistemas inteligentes.",
       "projects.hero.back": "← Voltar à página principal",
-      "projects.hero.stats": "12 projetos · 5 em curso · 7 concluídos",
+      "projects.hero.stats": "12 projetos · 2 em curso · 10 concluídos",
       "projects.ongoing.eyebrow": "Atividade atual",
       "projects.ongoing.title": "Projetos em curso",
       "projects.completed.eyebrow": "Histórico",
       "projects.completed.title": "Projetos concluídos",
       "projects.status.active": "Em curso",
       "projects.status.done": "Concluído",
-      "projects.period.202310": "2023/10 – Atual",
-      "projects.period.202304": "2023/04 – Atual",
-      "projects.period.202201": "2022/01 – Atual",
+      "projects.period.202304Done": "Início: 2023/04",
       "projects.label.reference": "Referência:",
       "projects.label.role": "Função:",
       "projects.label.institution": "Instituição:",
@@ -112,6 +110,10 @@
       "projects.fund.mcin": "España Ministerio de Ciencia e Innovación",
       "projects.fund.compete":
         "Autoridade de Gestão do Programa Operacional Competitividade e Internacionalização",
+      "projects.fund.centro2030":
+        "Comissão de Coordenação e Desenvolvimento Regional do Centro (CENTRO 2030 / FEDER)",
+      "projects.fund.feder":
+        "Fundo Europeu de Desenvolvimento Regional (FEDER)",
       "projects.ref.smartfarm": "Projeto n.º 46078 - Mobilizador",
       "projects.more":
         'Ver o perfil completo no Ciência Vitae <span aria-hidden="true">↗</span>',
@@ -197,16 +199,14 @@
       "projects.hero.summary":
         "Scientific research and technological development projects in artificial intelligence, machine learning, evolutionary computation, computer vision, and intelligent systems.",
       "projects.hero.back": "← Back to home page",
-      "projects.hero.stats": "12 projects · 5 ongoing · 7 completed",
+      "projects.hero.stats": "12 projects · 2 ongoing · 10 completed",
       "projects.ongoing.eyebrow": "Current activity",
       "projects.ongoing.title": "Ongoing projects",
       "projects.completed.eyebrow": "Track record",
       "projects.completed.title": "Completed projects",
       "projects.status.active": "Ongoing",
       "projects.status.done": "Completed",
-      "projects.period.202310": "2023/10 – Present",
-      "projects.period.202304": "2023/04 – Present",
-      "projects.period.202201": "2022/01 – Present",
+      "projects.period.202304Done": "Started: 2023/04",
       "projects.label.reference": "Reference:",
       "projects.label.role": "Role:",
       "projects.label.institution": "Institution:",
@@ -225,6 +225,9 @@
       "projects.fund.mcin": "Spanish Ministry of Science and Innovation",
       "projects.fund.compete":
         "Competitiveness and Internationalization Operational Programme (COMPETE 2020)",
+      "projects.fund.centro2030":
+        "Regional Coordination and Development Commission of the Centre (CENTRO 2030 / ERDF)",
+      "projects.fund.feder": "European Regional Development Fund (ERDF)",
       "projects.ref.smartfarm": "Project No. 46078 — Mobilizing",
       "projects.more":
         'View full profile on Ciência Vitae <span aria-hidden="true">↗</span>',
