@@ -84,7 +84,7 @@
       "projects.hero.summary":
         "Projetos de investigação científica e desenvolvimento tecnológico em inteligência artificial, aprendizagem automática, computação evolutiva, visão por computador e sistemas inteligentes.",
       "projects.hero.back": "← Voltar à página principal",
-      "projects.hero.stats": "12 projetos · 2 em curso · 10 concluídos",
+      "projects.hero.stats": "13 projetos · 3 em curso · 10 concluídos",
       "projects.ongoing.eyebrow": "Atividade atual",
       "projects.ongoing.title": "Projetos em curso",
       "projects.completed.eyebrow": "Histórico",
@@ -199,7 +199,7 @@
       "projects.hero.summary":
         "Scientific research and technological development projects in artificial intelligence, machine learning, evolutionary computation, computer vision, and intelligent systems.",
       "projects.hero.back": "← Back to home page",
-      "projects.hero.stats": "12 projects · 2 ongoing · 10 completed",
+      "projects.hero.stats": "13 projects · 3 ongoing · 10 completed",
       "projects.ongoing.eyebrow": "Current activity",
       "projects.ongoing.title": "Ongoing projects",
       "projects.completed.eyebrow": "Track record",
