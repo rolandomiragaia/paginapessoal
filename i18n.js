@@ -67,6 +67,8 @@
       "publications.title": "Publicações",
       "publications.thesis":
         "Tese de doutoramento, Universidad de Extremadura · 2022",
+      "publications.dea":
+        "Dissertação de mestrado (DEA), Universidad de Extremadura · 2008",
       "publications.more":
         'Ver o perfil completo no Google Scholar <span aria-hidden="true">↗</span>',
 
@@ -182,6 +184,7 @@
       "publications.eyebrow": "Scientific output",
       "publications.title": "Publications",
       "publications.thesis": "PhD thesis, University of Extremadura · 2022",
+      "publications.dea": "MSc / DEA thesis, University of Extremadura · 2008",
       "publications.more":
         'View full profile on Google Scholar <span aria-hidden="true">↗</span>',
 
